@@ -1,0 +1,7 @@
+{
+  "name": "Aura Voice Agent",
+  "description": "A next-generation customer service voice agent powered by Gemini Live API. Capable of real-time, natural conversation with access to order and appointment data via function calling.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
